@@ -24,12 +24,12 @@ options = ['A) Paris B) London C) Berlin D) Madrid',
 
 answers = ['A', 'B', 'C', 'D', 'A', 'B', 'C', 'D', 'A', 'B']
 
-Amount = [100000, 200000, 300000, 400000, 500000, 600000, 700000, 800000, 900000, 1000000]
+Amount = [1000, 2000, 5000, 10000, 50000, 100000, 200000, 500000, 900000, 1000000]
 
     
 print('''    
                                 WELCOME TO KBC
-                              Kaun Banega Corepati
+                              Kaun Banega Corepati\n 
 ''')
 reward = []
 for i in range(10):
@@ -53,7 +53,8 @@ for i in range(10):
         print('Here`s your next question:\n')
     else:
         print(f"Wrong answer! The correct answer was {answers[i]}.\n")
-        print('Here`s your next question:\n')
+        # print(f"You loose!\n your total winning is {sum(reward)}")
+        break
 
 print("Thank you for playing KBC!")
-print('Your total winnings is:', sum(reward))
+print(f"Your total winnings is:₹{sum(reward)}")
