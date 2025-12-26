@@ -1,8 +1,4 @@
-# 🏆 Kaun Banega Crorepati (KBC) – Python Client-Based Game
-
-<p align="center">
-  <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="700"/>
-</p>
+# 🏆 Kaun Banega Crorepati (KBC)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Active-success" />
@@ -54,7 +50,7 @@ The game runs entirely on the **client side**, requires **no internet**, and dem
 ## 🎮 Gameplay Preview
 
 <p align="center">
-  <img src="https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif" width="600"/>
+  <img src="https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif" width="300"/>
 </p>
 
 ---
@@ -67,9 +63,9 @@ The game runs entirely on the **client side**, requires **no internet**, and dem
 ### ▶️ Steps
 
 ```bash
-git clone https://github.com/your-username/kbc-game.git
-cd kbc-game
-python kbc.py
+git clone https://github.com/Sayan124/KBC-GAME.git
+cd KBC-GAME
+python KBC\ game.py
 ```
 
 ---
@@ -130,14 +126,14 @@ Answer all questions correctly to become the Crorepati 🏆
 
 Level	Amount
 
-1	₹1,000
-2	₹2,000
-3	₹5,000
-4	₹10,000
-5	₹50,000
-6	₹1,00,000
-7	₹5,00,000
-8	₹10,00,000
+- ₹1,000
+- ₹2,000
+- ₹5,000
+- ₹10,000
+- ₹50,000
+- ₹1,00,000
+- ₹5,00,000
+- ₹10,00,000
 
 
 
