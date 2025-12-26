@@ -1,0 +1,59 @@
+
+
+question = ['Q1) What is the capital of France?',
+            'Q2) What is 2 + 2?',
+            'Q3) Who wrote "Romeo and Juliet"?',
+            'Q4) What is the largest planet in our solar system?',
+            'Q5) Who painted the Mona Lisa?',
+            'Q6) What is the boiling point of water?',
+            'Q7) Who discovered penicillin?',
+            'Q8) What is the chemical symbol for gold?',
+            'Q9) Who was the first President of the United States?',
+            'Q10) What is the hardest natural substance on Earth?']
+
+options = ['A) Paris B) London C) Berlin D) Madrid', 
+          'B) 4 A) 3 C) 5 D) 6', 
+          'C) Shakespeare A) Dickens B) Hemingway D) Tolkien', 
+          'D) Jupiter A) Saturn B) Earth C) Mars',
+          'A) Da Vinci B) Van Gogh C) Picasso D) Rembrandt', 
+          'B) 100°C A) 90°C C) 80°C D) 70°C', 
+          'C) Fleming A) Newton B) Einstein D) Curie', 
+          'D) Au A) Ag B) Fe C) Pb',
+          'A) Washington B) Lincoln C) Jefferson D) Adams', 
+          'B) Diamond A) Gold C) Silver D) Iron']
+
+answers = ['A', 'B', 'C', 'D', 'A', 'B', 'C', 'D', 'A', 'B']
+
+Amount = [100000, 200000, 300000, 400000, 500000, 600000, 700000, 800000, 900000, 1000000]
+
+    
+print('''    
+                                WELCOME TO KBC
+                              Kaun Banega Corepati
+''')
+reward = []
+for i in range(10):
+    print(question[i],'for ₹',Amount[i],'\n')
+    print(options[i],'\n')
+    user_input = input('Enter your answer (A, B, C, or D): ').upper()
+    
+    if user_input not in ['A', 'B', 'C', 'D']:
+        print("Invalid input. Please enter A, B, C, or D.\n")
+        user_input = input('Enter your answer (A, B, C, or D): ').upper()
+        print("Invalid input. Please enter A, B, C, or D.\n")
+        user_input = input('Enter your answer (A, B, C, or D): ').upper()
+        print("Invalid input. Please enter A, B, C, or D.\n")
+        continue
+    
+    if user_input == answers[i]:
+        print("Correct answer!\n")
+        print('You have won','₹',Amount[i],'\n')
+        reward = Amount[:i+1] 
+        print('Your total amount is:', sum(reward),'\n')
+        print('Here`s your next question:\n')
+    else:
+        print(f"Wrong answer! The correct answer was {answers[i]}.\n")
+        print('Here`s your next question:\n')
+
+print("Thank you for playing KBC!")
+print('Your total winnings is:', sum(reward))
