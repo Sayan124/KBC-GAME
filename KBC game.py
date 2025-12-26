@@ -12,15 +12,15 @@ question = ['Q1) What is the capital of France?',
             'Q10) What is the hardest natural substance on Earth?']
 
 options = ['A) Paris B) London C) Berlin D) Madrid', 
-          'B) 4 A) 3 C) 5 D) 6', 
-          'C) Shakespeare A) Dickens B) Hemingway D) Tolkien', 
-          'D) Jupiter A) Saturn B) Earth C) Mars',
+          'A) 3 B) 4 C) 5 D) 6', 
+          'A) Dickens B) Hemingway C) Shakespeare D) Tolkien', 
+          'A) Saturn B) Earth C) Mars D) Jupiter',
           'A) Da Vinci B) Van Gogh C) Picasso D) Rembrandt', 
-          'B) 100°C A) 90°C C) 80°C D) 70°C', 
-          'C) Fleming A) Newton B) Einstein D) Curie', 
-          'D) Au A) Ag B) Fe C) Pb',
+          'A) 90°C B) 100°C C) 80°C D) 70°C', 
+          'A) Newton B) Einstein C) Fleming D) Curie', 
+          'A) Ag B) Fe C) Pb D) Au',
           'A) Washington B) Lincoln C) Jefferson D) Adams', 
-          'B) Diamond A) Gold C) Silver D) Iron']
+          'A) Gold B) Diamond C) Silver D) Iron']
 
 answers = ['A', 'B', 'C', 'D', 'A', 'B', 'C', 'D', 'A', 'B']
 
